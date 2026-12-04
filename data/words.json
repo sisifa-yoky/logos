@@ -1,0 +1,86 @@
+[
+  {
+    "id": "komorebi",
+    "word": "Komorebi",
+    "native": "木漏れ日",
+    "language": "Japanese",
+    "pronunciation": "koh-moh-reh-bee",
+    "type": "Noun",
+    "meaning": "The sunlight that filters through the leaves of trees.",
+    "feeling": "A quiet, fleeting kind of beauty found in an ordinary moment.",
+    "context": "Used to describe the shifting patterns of light and shadow beneath a canopy of trees.",
+    "example": "We sat beneath the trees and watched the komorebi move across the path.",
+    "categories": [
+      "Nature",
+      "Everyday moments"
+    ]
+  },
+  {
+    "id": "saudade",
+    "word": "Saudade",
+    "native": "Saudade",
+    "language": "Portuguese",
+    "pronunciation": "sow-dah-deh",
+    "type": "Noun",
+    "meaning": "A deep emotional longing for someone or something absent, often mixed with affection and melancholy.",
+    "feeling": "Missing something while being grateful that it existed.",
+    "context": "Often associated with memory, distance, love and the passage of time.",
+    "example": "Years later, the old photographs still filled her with saudade.",
+    "categories": [
+      "Longing",
+      "Memory",
+      "Relationships"
+    ]
+  },
+  {
+    "id": "hiraeth",
+    "word": "Hiraeth",
+    "native": "Hiraeth",
+    "language": "Welsh",
+    "pronunciation": "hee-rye-th",
+    "type": "Noun",
+    "meaning": "A homesickness for a home, place or time that may no longer exist or may never have existed exactly as remembered.",
+    "feeling": "Longing for a sense of belonging that feels just out of reach.",
+    "context": "Often used for a deep attachment to Wales, but also describes a more universal longing for an irretrievable home.",
+    "example": "Whenever she heard the language, hiraeth brought her back to a place she could no longer return to.",
+    "categories": [
+      "Longing",
+      "Belonging",
+      "Memory"
+    ]
+  },
+  {
+    "id": "fernweh",
+    "word": "Fernweh",
+    "native": "Fernweh",
+    "language": "German",
+    "pronunciation": "FEHRN-vay",
+    "type": "Noun",
+    "meaning": "A longing for distant places; the ache of wanting to be somewhere far away.",
+    "feeling": "Restlessness stirred by places you have not yet seen.",
+    "context": "A counterpart to homesickness, describing the pull of the unfamiliar and faraway.",
+    "example": "Maps and train schedules always awakened her fernweh.",
+    "categories": [
+      "Longing",
+      "Travel",
+      "Existence"
+    ]
+  },
+  {
+    "id": "wabi-sabi",
+    "word": "Wabi-sabi",
+    "native": "侘び寂び",
+    "language": "Japanese",
+    "pronunciation": "wah-bee sah-bee",
+    "type": "Aesthetic concept",
+    "meaning": "An appreciation of beauty in imperfection, impermanence and simplicity.",
+    "feeling": "Finding peace in things that are unfinished, weathered or changing.",
+    "context": "A Japanese aesthetic rooted in an awareness of impermanence and the understated character of natural things.",
+    "example": "The chipped cup had a quiet beauty that reminded him of wabi-sabi.",
+    "categories": [
+      "Existence",
+      "Human nature",
+      "Everyday moments"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F5F0E8">
+    <title>LOGOS. | A Dictionary of Human Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <nav class="main-nav" aria-label="Main navigation">
+            <button class="nav-link active" data-view="discover">WORDS</button>
+            <button class="nav-link" data-view="diary">DIARY</button>
+        </nav>
+        <div class="language-switch" aria-label="Choose language">
+            <button class="language-button active" data-language="EN" aria-pressed="true">EN</button>
+            <span>/</span>
+            <button class="language-button" data-language="JA" aria-pressed="false">日本語</button>
+        </div>
+    </div>
+
+    <main>
+    <section id="discoverView" class="view active">
+        <section class="discovery-tools">
+            <div class="search-wrap">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input type="search" id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Search a word, feeling or language..." autocomplete="off">
+                <button id="clearSearch" type="button" aria-label="Clear search" data-i18n-aria="clearSearch">×</button>
+            </div>
+            <button class="random-button" id="randomButton" type="button">NEW WORDS ↗</button>
+        </section>
+
+        <p class="discovery-notice hidden" id="discoveryNotice" role="status"></p>
+    <section id="wordGrid" class="word-grid" aria-live="polite"></section>
+            <div id="emptyState" class="empty-state hidden">
+                <p class="empty-symbol">∅</p>
+                <h2 data-i18n="emptyTitle">Not quite the word?</h2>
+                <p data-i18n="emptyDescription">Try another feeling, language or expression.</p>
+            </div>
+    </section>
+
+    <section id="diaryView" class="view">
+        <div class="diary-content">
+        <div class="diary-columns">
+        <section class="diary-panel">
+        <div class="diary-section-heading">
+            <h2 data-i18n="savedWords">Saved words</h2>
+            <span id="savedCount">0 words</span>
+        </div>
+        <section id="savedGrid" class="word-grid"></section>
+    </section>
+
+        <section class="diary-panel reflection-panel">
+            <div class="diary-section-heading">
+                <h2 data-i18n="reflections">Reflections</h2>
+            </div>
+            <div class="reflection-editor">
+                <label for="reflectionTitle" data-i18n="reflectionLabel">A thought, a memory, a feeling.</label>
+                <input type="text" id="reflectionTitle" data-i18n-placeholder="reflectionTitlePlaceholder" placeholder="Give this entry a title..." maxlength="100">
+                <textarea id="reflectionText" data-i18n-placeholder="reflectionTextPlaceholder" placeholder="Write whatever comes to mind..." rows="5"></textarea>
+                <button id="saveReflection" class="save-reflection" type="button" data-i18n="saveReflection">Keep this thought ↗</button>
+            </div>
+            <div id="reflectionList" class="reflection-list"></div>
+        </section>
+        </div>
+    </div>
+    </section>
+</main>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
