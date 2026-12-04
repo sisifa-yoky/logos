@@ -4,3 +4,6 @@
 !.env.example
 node_modules/
 .wrangler/
+js/firebase.js
+js/discovery.js
+js/translation.js
